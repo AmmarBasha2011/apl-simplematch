@@ -1,0 +1,20 @@
+{
+  "name": "simplematch",
+  "package": "simplematch",
+  "version": "1.0.0",
+  "title": "مكتبة simplematch للغة APL",
+  "description": "مكتبة simplematch للغة APL. كلمات عربية للغة APL تلف حزمة simplematch.",
+  "entry": "simplematch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "simplematch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "simplematch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-simplematch"
+}
