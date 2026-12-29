@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة simplematch للغة APL
 
 مكتبة simplematch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simplematch`.
